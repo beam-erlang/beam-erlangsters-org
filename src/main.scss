@@ -1,0 +1,20 @@
+@import "bootstrap/scss/bootstrap";
+
+body {
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+svg.bi {
+  fill: currentColor;
+}
+
+[data-bs-theme="dark"] .btn-outline-secondary {
+  --bs-btn-color: var(--bs-secondary-color);
+}

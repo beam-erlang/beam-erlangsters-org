@@ -1,0 +1,43 @@
+articles_groups:
+- title: Architecture
+  articles:
+  - title: Language, VM and frameworks
+    url: /learn/beyond-erlang
+  - title: The OTP framework
+    url: /learn/bundled-otp
+  - title: One VM, two distributions
+    url: /learn/re-imagining-erlang-otp
+- title: CLI and projects
+  articles:
+  - title: Developer CLI and tools
+    url: /learn/new-cli-utility
+  - title: REPL shell
+    url: /learn/repl-shell
+  - title: Building and packaging
+    url: /learn/beamify
+- title: Embedding and deployment
+  articles:
+  - title: Embedding the BEAM
+    url: /learn/embedding-beam
+  - title: Native extensions
+    url: /learn/extending-c-api
+  - title: Standalone VMs and deployment
+    url: /learn/standalone-vms
+- title: Packages
+  articles:
+  - title: The BEAM package format
+    url: /learn/beam-format
+  - title: Package workflows
+    url: /learn/package-manager
+- title: Building and verification
+  articles:
+  - title: CMake builds
+    url: /learn/new-cmake-build-system
+  - title: Workflow, CI/CD and verification
+    url: /learn/workflow-cicd
+- title: Applications
+  articles:
+  - title: Graphical applications
+    url: /learn/graphical-applications
+  - title: Android and iOS
+    url: /learn/android-and-ios-support

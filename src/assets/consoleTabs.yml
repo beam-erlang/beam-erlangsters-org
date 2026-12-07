@@ -1,0 +1,59 @@
+tabs:
+- name: Shell
+  description: "An example session with the installed beam command; startup banner omitted."
+  link: /learn/repl-shell
+  linkText: Explore the shell
+  text: |
+    $ beam shell
+    1> X = 41.
+    41
+    2> X + 1.
+    42
+    3> q().
+- name: Source
+  description: "The hello_world source fixture, run with an installed BEAM/Erlang distribution."
+  link: /learn/new-cli-utility
+  linkText: Run Erlang from source
+  text: |
+    $ cat hello_world.erl
+    -module(hello_world).
+    -export([main/1]).
+
+    main(_Args) ->
+        io:format("Hello, World!~n"),
+        erlang:halt(0).
+
+    $ beam run hello_world.erl
+    Hello, World!
+- name: Compile
+  description: "Compile the same source to bytecode without running its entry function."
+  link: /learn/beamify
+  linkText: Build and package applications
+  text: |
+    $ beam compile -o build/ebin -- hello_world.erl
+    $ ls build/ebin
+    hello_world.beam
+- name: Projects
+  description: "Experimental local workflow for an existing beam.toml project with its dependency sources available."
+  link: /learn/package-manager
+  linkText: Understand package workflows
+  text: |
+    $ beam build .
+    $ beam-pkg install .
+    $ beam run --project .
+
+    # A shell using the installed project selection:
+    $ beam shell --project .
+- name: Embed
+  description: "Build the maintained first-call C example against a matching installed SDK with its compiler. Run these commands in the example directory."
+  link: /learn/embedding-beam
+  linkText: Read the embedding guide
+  text: |
+    $ cmake -S . -B build \
+        -DCMAKE_PREFIX_PATH=/absolute/path/to/sdk
+    $ cmake --build build
+    $ ./build/first-call
+    42
+
+    # The C host loads answer.beam and calls answer:value/0.
+    # It releases the copied result and shuts down the VM.
